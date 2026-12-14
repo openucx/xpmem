@@ -15,7 +15,9 @@ module_sources = \
     xpmem_pfn.c \
     xpmem_private.h
 
-EXTRA_DIST = ${module_sources}
+EXTRA_DIST = ${module_sources} config_kernel test_cases
+
+DISTCLEANFILES = xpmem_kernel.h
 
 module_DATA = $(MODULE)
 
@@ -31,5 +33,8 @@ modules_install: $(MODULE)
 
 clean-local:
 	$(MAKE) -C $(KERNEL_PATH) M=$(abs_builddir) clean
+
+distclean-local:
+	rm -rf test_mods/
 
 .PHONY: $(MODULE)
