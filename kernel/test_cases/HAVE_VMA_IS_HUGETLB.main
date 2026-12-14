@@ -1,0 +1,1 @@
+vma_is_hugetlb(NULL);

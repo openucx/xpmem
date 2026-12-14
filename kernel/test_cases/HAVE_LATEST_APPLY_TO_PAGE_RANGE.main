@@ -1,0 +1,2 @@
+int a = callback(NULL, 1, NULL);
+return a;
