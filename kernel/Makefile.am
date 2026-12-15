@@ -15,7 +15,7 @@ module_sources = \
     xpmem_pfn.c \
     xpmem_private.h
 
-EXTRA_DIST = ${module_sources} config_kernel test_cases Kbuild
+EXTRA_DIST = ${module_sources} config_kernel test_cases Kbuild Makefile.dkms
 
 DISTCLEANFILES = xpmem_kernel.h
 
