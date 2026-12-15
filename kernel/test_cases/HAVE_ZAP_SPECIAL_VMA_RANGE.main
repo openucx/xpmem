@@ -1,0 +1,1 @@
+zap_special_vma_range(NULL, 0, 0);

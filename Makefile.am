@@ -22,6 +22,8 @@ EXTRA_DIST = \
 	dkms.conf \
 	debian
 
+DISTCLEANFILES = .version $(distdir).tar.bz2
+
 .version:
 	echo "#%Module" > $@
 	echo "set ModulesVersion \"@MODULE_VERSION@\"" >> $@
